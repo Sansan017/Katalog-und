@@ -26,17 +26,14 @@
  </head>
  <body data-template-id="__page-root" class="app-shell w-full min-h-screen" style="background: rgb(248, 244, 238);">
   <header class="nav-glass sticky top-0 z-40 w-full border-b border-[#e6ddd4]">
-   <nav class="mx-auto flex w-full max-w-7xl items-center gap-3 px-4 py-3 sm:px-6" aria-label="Navigasi utama">
-    <a href="#catalog" class="min-w-0 flex-1"> <p data-template-id="store-kicker" class="canva-text text-[9px] font-bold uppercase tracking-[.18em]" style="color: rgb(200, 137, 131); font-weight: 700; font-style: normal; font-size: 15px; letter-spacing: 0.1rem;">KATALOG PERCETAKAN</p><h1 data-template-id="store-name" class="canva-text serif mt-0.5 truncate font-semibold leading-none" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 25px;">San Printworks</h1></a> <label class="relative hidden max-w-xs flex-1 sm:block"> <span class="sr-only">Cari produk percetakan</span><i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-[#687967]" style="width:16px;height:16px"></i> <input id="search-input" data-template-id="search-input" type="search" class="canva-input w-full rounded-full border border-[#e1d6cc] bg-[#fffdfa] py-2 pl-9 pr-3 text-sm outline-none focus:border-[#687967] focus:ring-2 focus:ring-[#687967]/15" placeholder="Cari produk..." style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;"> </label> <button id="mobile-search-button" type="button" data-template-id="mobile-search-button" class="canva-button flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#e1d6cc] bg-[#fffdfa] text-[#455b49] sm:hidden" aria-label="Buka pencarian" style="background: rgb(255, 253, 250); color: rgb(69, 91, 73);"><i data-lucide="search" style="width:18px;height:18px"></i></button> <button id="cart-button" type="button" data-template-id="cart-button" class="canva-button flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#455b49] text-white shadow-[0_8px_18px_rgba(69,91,73,.25)]" aria-label="Lihat pesanan aktif" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255);"><i data-lucide="shopping-bag" style="width:18px;height:18px"></i></button>
+   <nav class="mx-auto flex w-full max-w-7xl items-center gap-3 px-4 py-3 sm:px-6" aria-label="Navigasi utama"><a href="#catalog" class="min-w-0 flex-1"> <p data-template-id="store-kicker" class="canva-text text-[9px] font-bold uppercase tracking-[.18em]" style="color: rgb(200, 137, 131); font-weight: 700; font-style: normal; font-size: 15px; letter-spacing: 0.1rem;">KATALOG PERCETAKAN</p><h1 data-template-id="store-name" class="canva-text serif mt-0.5 truncate font-semibold leading-none" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 25px;">San Printworks</h1></a> <label class="relative hidden max-w-xs flex-1 sm:block"> <span class="sr-only">Cari produk percetakan</span><i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-[#687967]" style="width:16px;height:16px"></i> <input id="search-input" data-template-id="search-input" type="search" class="canva-input w-full rounded-full border border-[#e1d6cc] bg-[#fffdfa] py-2 pl-9 pr-3 text-sm outline-none focus:border-[#687967] focus:ring-2 focus:ring-[#687967]/15" placeholder="Cari produk..." style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;"> </label> <button id="mobile-search-button" type="button" data-template-id="mobile-search-button" class="canva-button flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#e1d6cc] bg-[#fffdfa] text-[#455b49] sm:hidden" aria-label="Buka pencarian" style="background: rgb(255, 253, 250); color: rgb(69, 91, 73);"><i data-lucide="search" style="width:18px;height:18px"></i></button> <button id="cart-button" type="button" data-template-id="cart-button" class="canva-button flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#455b49] text-white shadow-[0_8px_18px_rgba(69,91,73,.25)]" aria-label="Lihat pesanan aktif" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255);"><i data-lucide="shopping-bag" style="width:18px;height:18px"></i></button>
    </nav>
-   <div id="mobile-search-panel" class="hidden border-t border-[#e6ddd4] px-4 pb-3 sm:hidden">
-    <label class="relative block"><span class="sr-only">Cari produk percetakan</span><i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-[#687967]" style="width:16px;height:16px"></i><input id="mobile-search-input" data-template-id="mobile-search-input" type="search" class="canva-input w-full rounded-full border border-[#e1d6cc] bg-[#fffdfa] py-2.5 pl-9 pr-3 text-sm outline-none" placeholder="Cari produk percetakan..." style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;"></label>
+   <div id="mobile-search-panel" class="hidden border-t border-[#e6ddd4] px-4 pb-3 sm:hidden"><label class="relative block"><span class="sr-only">Cari produk percetakan</span><i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-[#687967]" style="width:16px;height:16px"></i><input id="mobile-search-input" data-template-id="mobile-search-input" type="search" class="canva-input w-full rounded-full border border-[#e1d6cc] bg-[#fffdfa] py-2.5 pl-9 pr-3 text-sm outline-none" placeholder="Cari produk percetakan..." style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;"></label>
    </div>
   </header>
   <main class="w-full">
    <section class="mx-auto w-full max-w-7xl px-4 pt-5 sm:px-6 sm:pt-7">
-    <div data-template-id="hero-section" class="canva-banner relative isolate overflow-hidden rounded-[2rem] bg-[#4b403a] shadow-[0_20px_45px_rgba(63,47,40,.17)]" style="background: rgb(75, 64, 58);">
-     <img data-template-id="hero-image" loading="lazy" class="canva-image absolute inset-0 h-full w-full object-cover opacity-75" src="https://images.pexels.com/photos/4544721/pexels-photo-4544721.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Elegant flat lay featuring a pink peony, handwritten letter, and ring on textured paper.">
+    <div data-template-id="hero-section" class="canva-banner relative isolate overflow-hidden rounded-[2rem] bg-[#4b403a] shadow-[0_20px_45px_rgba(63,47,40,.17)]" style="background: rgb(75, 64, 58);"><img data-template-id="hero-image" loading="lazy" class="canva-image absolute inset-0 h-full w-full object-cover opacity-75" src="https://images.pexels.com/photos/4544721/pexels-photo-4544721.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Elegant flat lay featuring a pink peony, handwritten letter, and ring on textured paper.">
      <div class="absolute inset-0 bg-gradient-to-r from-[#332a27]/90 via-[#332a27]/62 to-[#332a27]/20"></div>
      <div class="relative flex min-h-[360px] max-w-xl flex-col justify-center px-6 py-12 sm:min-h-[430px] sm:px-12">
       <p data-template-id="hero-eyebrow" class="canva-text hero-copy text-[10px] font-bold uppercase tracking-[.22em]" style="color: rgb(242, 215, 206); font-weight: 700; font-style: normal; font-size: 15px; letter-spacing: 0.14rem;">PRINTED WITH INTENTION</p>
@@ -47,8 +44,7 @@
    </section>
    <section id="catalog" class="mt-7 w-full">
     <div class="sticky top-0 z-30 border-y border-[#e6ddd4] bg-[#f8f4ee]/95 py-3 backdrop-blur-md">
-     <nav id="category-tabs" class="category-scroll mx-auto flex w-full max-w-7xl gap-2 overflow-x-auto px-4 sm:px-6" aria-label="Kategori produk">
-      <button type="button" data-category="Semua" data-template-id="category-all" class="canva-tabs category-tab active whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Semua</button> <button type="button" data-category="Undangan" data-template-id="category-undangan" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Undangan</button> <button type="button" data-category="Buku Yasin" data-template-id="category-yasin" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Buku Yasin</button> <button type="button" data-category="Banner" data-template-id="category-banner" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Banner</button> <button type="button" data-category="Medali" data-template-id="category-medali" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Medali</button> <button type="button" data-category="Kartu Nama" data-template-id="category-kartu" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Kartu Nama</button>
+     <nav id="category-tabs" class="category-scroll mx-auto flex w-full max-w-7xl gap-2 overflow-x-auto px-4 sm:px-6" aria-label="Kategori produk"><button type="button" data-category="Semua" data-template-id="category-all" class="canva-tabs category-tab active whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Semua</button> <button type="button" data-category="Undangan" data-template-id="category-undangan" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Undangan</button> <button type="button" data-category="Buku Yasin" data-template-id="category-yasin" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Buku Yasin</button> <button type="button" data-category="Banner" data-template-id="category-banner" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Banner</button> <button type="button" data-category="Medali" data-template-id="category-medali" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Medali</button> <button type="button" data-category="Kartu Nama" data-template-id="category-kartu" class="canva-tabs category-tab whitespace-nowrap rounded-full border border-[#dfd4ca] bg-[#fffdfa] px-4 py-2 text-xs font-bold" style="background: rgb(255, 253, 250); color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 15px;">Kartu Nama</button>
      </nav>
     </div>
     <section class="mx-auto w-full max-w-7xl px-4 py-9 sm:px-6 sm:py-12" aria-labelledby="catalog-title">
@@ -60,8 +56,10 @@
       <p id="result-count" class="rounded-full bg-[#eaf0e8] px-3 py-2 text-xs font-bold text-[#455b49]"></p>
      </div>
      <div id="product-grid" class="mt-7 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3" aria-label="Produk percetakan">
-      <article data-product="undangan-gp" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="undangan-gp">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-1" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/15598499/pexels-photo-15598499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Beautiful floral wedding invitation with a purple bow and white roses.">
+      <article data-product="undangan-gp" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="undangan-gp">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-1" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/15598499/pexels-photo-15598499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Beautiful floral wedding invitation with a purple bow and white roses.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-1" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">UNDANGAN</p>
@@ -69,11 +67,14 @@
          <p data-template-id="product-spec-1" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Softcover premium + amplop · Min. 100 pcs</p>
          <p data-template-id="product-price-1" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp1.800</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-1" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="undangan-gp" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-1" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="undangan-gp" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="undangan-luxe" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="undangan-luxe">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-2" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/8245196/pexels-photo-8245196.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Elegant wedding invitation layout with menu and place card on textured surface.">
+      <article data-product="undangan-luxe" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="undangan-luxe">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-2" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/8245196/pexels-photo-8245196.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Elegant wedding invitation layout with menu and place card on textured surface.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-2" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">UNDANGAN</p>
@@ -81,11 +82,14 @@
          <p data-template-id="product-spec-2" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Lipat 3 elegan · Min. 100 pcs</p>
          <p data-template-id="product-price-2" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp2.300</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-2" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="undangan-luxe" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-2" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="undangan-luxe" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="yasin-softcover" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="yasin-softcover">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-3" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/10336357/pexels-photo-10336357.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A Quran featuring intricate gold designs on a blue background.">
+      <article data-product="yasin-softcover" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="yasin-softcover">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-3" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/10336357/pexels-photo-10336357.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A Quran featuring intricate gold designs on a blue background.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-3" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">BUKU YASIN</p>
@@ -93,11 +97,14 @@
          <p data-template-id="product-spec-3" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Cover art carton · Min. 50 pcs</p>
          <p data-template-id="product-price-3" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp12.000</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-3" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="yasin-softcover" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-3" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="yasin-softcover" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="yasin-hardcover" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="yasin-hardcover">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-4" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/3616003/pexels-photo-3616003.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A beautifully crafted Quran with intricate golden patterns on a hardcover.">
+      <article data-product="yasin-hardcover" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="yasin-hardcover">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-4" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/3616003/pexels-photo-3616003.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A beautifully crafted Quran with intricate golden patterns on a hardcover.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-4" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">BUKU YASIN</p>
@@ -105,11 +112,14 @@
          <p data-template-id="product-spec-4" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Hardcover laminasi · Min. 30 pcs</p>
          <p data-template-id="product-price-4" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp24.000</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-4" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="yasin-hardcover" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-4" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="yasin-hardcover" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="banner-event" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="banner-event">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-5" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Close-up of modern printing machine in a professional studio environment.">
+      <article data-product="banner-event" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="banner-event">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-5" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Close-up of modern printing machine in a professional studio environment.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-5" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">BANNER</p>
@@ -117,11 +127,14 @@
          <p data-template-id="product-spec-5" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Flexi / Albatros · Ukuran custom</p>
          <p data-template-id="product-price-5" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp55.000</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-5" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="banner-event" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-5" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="banner-event" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="medali-custom" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="medali-custom">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-6" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/6345332/pexels-photo-6345332.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A collection of trophies and medals displayed on a white desk.">
+      <article data-product="medali-custom" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="medali-custom">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-6" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/6345332/pexels-photo-6345332.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A collection of trophies and medals displayed on a white desk.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-6" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">MEDALI</p>
@@ -129,11 +142,14 @@
          <p data-template-id="product-spec-6" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Akrilik / kuningan · Min. 20 pcs</p>
          <p data-template-id="product-price-6" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp24.000</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-6" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="medali-custom" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-6" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="medali-custom" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
-      <article data-product="kartu-nama" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]"><button type="button" class="open-product block w-full text-left" data-product-id="kartu-nama">
-        <div class="product-photo-strip overflow-hidden"><img data-template-id="product-image-7" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/9878733/pexels-photo-9878733.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Stack of blank business cards on a marble background.">
+      <article data-product="kartu-nama" class="product-card overflow-hidden rounded-[1.25rem] border border-[#e6ddd4] bg-[#fffdfa] shadow-[0_8px_20px_rgba(63,47,40,.06)]">
+       <button type="button" class="open-product block w-full text-left" data-product-id="kartu-nama">
+        <div class="product-photo-strip overflow-hidden">
+         <img data-template-id="product-image-7" loading="lazy" class="canva-image product-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/9878733/pexels-photo-9878733.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Stack of blank business cards on a marble background.">
         </div>
         <div class="p-3 sm:p-4">
          <p data-template-id="product-category-7" class="canva-text text-[9px] font-bold uppercase tracking-[.15em]" style="color: rgb(104, 121, 103); font-weight: 700; font-style: normal; font-size: 15px;">KARTU NAMA</p>
@@ -141,7 +157,8 @@
          <p data-template-id="product-spec-7" class="canva-text mt-2 text-xs leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Art carton premium · Min. 100 pcs</p>
          <p data-template-id="product-price-7" class="canva-text mt-3 text-sm font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Mulai Rp700</p>
         </div></button>
-       <div class="px-3 pb-3 sm:px-4 sm:pb-4"><button type="button" data-template-id="choose-button-7" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="kartu-nama" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
+       <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+        <button type="button" data-template-id="choose-button-7" class="canva-button open-product w-full rounded-xl bg-[#455b49] px-2 py-2.5 text-xs font-bold text-white" data-product-id="kartu-nama" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pilih Desain</button>
        </div>
       </article>
      </div>
@@ -153,21 +170,24 @@
     <h2 id="reviews-title" data-template-id="reviews-title" class="canva-text serif mt-3 font-semibold" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 23px;">Hasil cetak yang hadir dengan kesan terbaik</h2>
     <p data-template-id="reviews-description" class="canva-text mt-3 max-w-2xl text-sm leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Mulai dari undangan personal hingga kebutuhan branding usaha, setiap detail kami proses dengan teliti.</p>
     <div class="reviews-scroll mt-7 flex gap-4 overflow-x-auto pb-2">
-     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]"><img data-template-id="review-image-1" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/31039955/pexels-photo-31039955.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A beautifully designed floral wedding invitation with subtle pastel colors.">
+     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]">
+      <img data-template-id="review-image-1" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/31039955/pexels-photo-31039955.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A beautifully designed floral wedding invitation with subtle pastel colors.">
       <div class="p-5">
        <p data-template-id="review-rating-1" class="canva-text text-sm tracking-[.1em]" style="color: rgb(200, 137, 131); font-weight: 400; font-style: normal; font-size: 15px;">★★★★★</p>
        <h3 data-template-id="review-name-1" class="canva-text serif mt-3 font-semibold" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 18px;">Rani &amp; Fajar</h3>
        <p data-template-id="review-text-1" class="canva-text mt-2 text-sm leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Hasil undangannya rapi, warna cetak lembut, dan admin sangat membantu dari awal.</p>
       </div>
      </article>
-     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]"><img data-template-id="review-image-2" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/33434578/pexels-photo-33434578.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Bride and groom embrace in a lush tropical garden.">
+     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]">
+      <img data-template-id="review-image-2" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/33434578/pexels-photo-33434578.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Bride and groom embrace in a lush tropical garden.">
       <div class="p-5">
        <p data-template-id="review-rating-2" class="canva-text text-sm tracking-[.1em]" style="color: rgb(200, 137, 131); font-weight: 400; font-style: normal; font-size: 15px;">★★★★★</p>
        <h3 data-template-id="review-name-2" class="canva-text serif mt-3 font-semibold" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 18px;">Dina &amp; Arief</h3>
        <p data-template-id="review-text-2" class="canva-text mt-2 text-sm leading-relaxed" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Buku Yasin hardcover terasa premium dan hasilnya sesuai kebutuhan keluarga kami.</p>
       </div>
      </article>
-     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]"><img data-template-id="review-image-3" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/29040997/pexels-photo-29040997.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Beautifully arranged tables with elegant decor at an indoor wedding reception.">
+     <article class="min-w-[min(82vw,20rem)] overflow-hidden rounded-[1.25rem] border border-[#e0d4ca] bg-[#fffdfa] sm:min-w-[19rem]">
+      <img data-template-id="review-image-3" loading="lazy" class="canva-image aspect-[4/3] w-full object-cover" src="https://images.pexels.com/photos/29040997/pexels-photo-29040997.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Beautifully arranged tables with elegant decor at an indoor wedding reception.">
       <div class="p-5">
        <p data-template-id="review-rating-3" class="canva-text text-sm tracking-[.1em]" style="color: rgb(200, 137, 131); font-weight: 400; font-style: normal; font-size: 15px;">★★★★★</p>
        <h3 data-template-id="review-name-3" class="canva-text serif mt-3 font-semibold" style="color: rgb(51, 42, 39); font-weight: 700; font-style: normal; font-size: 18px;">Nadia Studio</h3>
@@ -186,19 +206,23 @@
       <p data-template-id="footer-description" class="canva-text mt-4 max-w-sm text-sm leading-relaxed" style="color: rgb(223, 212, 204); font-weight: 400; font-style: normal; font-size: 15px;">Partner percetakan untuk momen personal dan kebutuhan usaha. Kami mengutamakan hasil rapi, proses responsif, serta detail yang berkesan.</p>
      </section>
      <section class="rounded-2xl border border-white/10 bg-white/5 p-5">
-      <div class="flex items-center gap-2 text-[#e7bcb7]"><i data-lucide="clock-3" style="width:18px;height:18px"></i>
+      <div class="flex items-center gap-2 text-[#e7bcb7]">
+       <i data-lucide="clock-3" style="width:18px;height:18px"></i>
        <h3 data-template-id="hours-title" class="canva-text font-bold" style="color: rgb(255, 250, 245); font-weight: 700; font-style: normal; font-size: 18px;">Jam Operasional</h3>
       </div>
       <p data-template-id="hours-text" class="canva-text mt-3 text-sm leading-relaxed" style="color: rgb(223, 212, 204); font-weight: 600; font-style: normal; font-size: 15px;">Senin - Sabtu: 08.00 - 17.00 WIB</p>
-      <div class="mt-6 flex flex-wrap gap-2"><a data-template-id="whatsapp-link" href="https://wa.me/6285794579702" target="_blank" rel="noopener noreferrer" class="canva-button inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-bold" style="background: rgb(200, 137, 131); color: rgb(255, 255, 255); font-weight: 700;"><i data-lucide="message-circle" style="width:17px;height:17px"></i><span data-template-id="whatsapp-link-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">WhatsApp CS</span></a><a data-template-id="instagram-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="canva-link inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:bg-white/10" aria-label="Instagram" style="color: rgb(255, 255, 255);"><i data-lucide="instagram" style="width:18px;height:18px"></i></a><a data-template-id="facebook-link" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="canva-link inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:bg-white/10" aria-label="Facebook" style="color: rgb(255, 255, 255);"><i data-lucide="facebook" style="width:18px;height:18px"></i></a>
+      <div class="mt-6 flex flex-wrap gap-2">
+       <a data-template-id="whatsapp-link" href="https://wa.me/6285794579702" target="_blank" rel="noopener noreferrer" class="canva-button inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-bold" style="background: rgb(200, 137, 131); color: rgb(255, 255, 255); font-weight: 700;"><i data-lucide="message-circle" style="width:17px;height:17px"></i><span data-template-id="whatsapp-link-text" class="canva-text" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">WhatsApp CS</span></a><a data-template-id="instagram-link" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="canva-link inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:bg-white/10" aria-label="Instagram" style="color: rgb(255, 255, 255);"><i data-lucide="instagram" style="width:18px;height:18px"></i></a><a data-template-id="facebook-link" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="canva-link inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:bg-white/10" aria-label="Facebook" style="color: rgb(255, 255, 255);"><i data-lucide="facebook" style="width:18px;height:18px"></i></a>
       </div>
      </section>
      <section>
-      <div class="flex items-center gap-2 text-[#e7bcb7]"><i data-lucide="map-pin" style="width:18px;height:18px"></i>
+      <div class="flex items-center gap-2 text-[#e7bcb7]">
+       <i data-lucide="map-pin" style="width:18px;height:18px"></i>
        <h3 data-template-id="location-title" class="canva-text font-bold" style="color: rgb(255, 250, 245); font-weight: 700; font-style: normal; font-size: 18px;">Lokasi Toko</h3>
       </div>
       <p data-template-id="location-address" class="canva-text mt-3 text-sm leading-relaxed" style="color: rgb(223, 212, 204); font-weight: 400; font-style: normal; font-size: 15px;">JHJF+33V, Jl. Raya Banjar - Sidaharja, Pataruman, Kec. Pataruman, Kota Banjar, Jawa Barat 46323</p>
-      <div class="mt-5 overflow-hidden rounded-2xl border border-white/10 shadow-xl"><iframe class="footer-map w-full border-0" title="Lokasi San Printworks" loading="lazy" src="https://www.google.com/maps?q=JHJF%2B33V%2C%20Jl.%20Raya%20Banjar%20-%20Sidaharja%2C%20Pataruman%2C%20Kota%20Banjar%2C%20Jawa%20Barat%2046323&amp;output=embed"></iframe>
+      <div class="mt-5 overflow-hidden rounded-2xl border border-white/10 shadow-xl">
+       <iframe class="footer-map w-full border-0" title="Lokasi San Printworks" loading="lazy" src="https://www.google.com/maps?q=JHJF%2B33V%2C%20Jl.%20Raya%20Banjar%20-%20Sidaharja%2C%20Pataruman%2C%20Kota%20Banjar%2C%20Jawa%20Barat%2046323&amp;output=embed"></iframe>
       </div><a data-template-id="directions-link" href="https://www.google.com/maps/search/?api=1&amp;query=Yogyakarta%20Indonesia" target="_blank" rel="noopener noreferrer" class="canva-link mt-3 inline-flex items-center gap-2 text-sm font-bold text-[#f2d7ce]" style="color: rgb(242, 215, 206); font-weight: 700;"><span data-template-id="directions-link-text" class="canva-text" style="color: rgb(242, 215, 206); font-weight: 700; font-style: normal; font-size: 15px;">Buka petunjuk arah</span><i data-lucide="arrow-up-right" style="width:16px;height:16px"></i></a>
      </section>
     </div>
@@ -209,7 +233,8 @@
   </footer>
   <div id="product-modal" class="fixed inset-0 z-50 hidden bg-[#332a27]/45 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-product-name">
    <div class="screen-height ml-auto flex w-full max-w-2xl flex-col bg-[#f8f4ee] shadow-2xl">
-    <header class="flex shrink-0 items-center justify-between border-b border-[#e6ddd4] bg-[#f8f4ee]/95 px-4 py-3"><button id="close-product-modal" type="button" data-template-id="back-button" class="canva-button flex h-10 w-10 items-center justify-center rounded-full border border-[#dfd4ca] bg-[#fffdfa] text-[#455b49]" aria-label="Kembali ke katalog" style="background: rgb(255, 253, 250); color: rgb(69, 91, 73);"><i data-lucide="chevron-left" style="width:21px;height:21px"></i></button>
+    <header class="flex shrink-0 items-center justify-between border-b border-[#e6ddd4] bg-[#f8f4ee]/95 px-4 py-3">
+     <button id="close-product-modal" type="button" data-template-id="back-button" class="canva-button flex h-10 w-10 items-center justify-center rounded-full border border-[#dfd4ca] bg-[#fffdfa] text-[#455b49]" aria-label="Kembali ke katalog" style="background: rgb(255, 253, 250); color: rgb(69, 91, 73);"><i data-lucide="chevron-left" style="width:21px;height:21px"></i></button>
      <div class="min-w-0 px-3 text-center">
       <p data-template-id="detail-kicker" class="canva-text text-[9px] font-bold uppercase tracking-[.17em]" style="color: rgb(200, 137, 131); font-weight: 700; font-style: normal; font-size: 15px; letter-spacing: 0.1rem;">DETAIL PRODUK</p>
       <p id="modal-nav-title" class="truncate text-sm font-bold"></p>
@@ -218,7 +243,8 @@
     <div class="flex-1 overflow-y-auto pb-[90px]">
      <section class="px-4 pt-5 sm:px-6">
       <div id="modal-art" class="overflow-hidden rounded-2xl bg-[#e8ddd2]">
-       <div id="modal-gallery" class="flex snap-x snap-mandatory overflow-x-auto"><img data-template-id="detail-image-front" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/15598499/pexels-photo-15598499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tampilan depan produk cetak"> <img data-template-id="detail-image-back" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/17262454/pexels-photo-17262454.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tampilan belakang produk cetak"> <img data-template-id="detail-image-open" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/8245196/pexels-photo-8245196.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Produk cetak terbuka"> <img data-template-id="detail-image-material" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Detail bahan dan proses cetak">
+       <div id="modal-gallery" class="flex snap-x snap-mandatory overflow-x-auto">
+        <img data-template-id="detail-image-front" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/15598499/pexels-photo-15598499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tampilan depan produk cetak"> <img data-template-id="detail-image-back" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/17262454/pexels-photo-17262454.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Tampilan belakang produk cetak"> <img data-template-id="detail-image-open" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/8245196/pexels-photo-8245196.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Produk cetak terbuka"> <img data-template-id="detail-image-material" loading="lazy" class="canva-image h-64 min-w-full snap-center object-cover sm:h-80" src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Detail bahan dan proses cetak">
        </div>
        <div id="gallery-dots" class="flex justify-center gap-2 bg-[#fffdfa] py-3" aria-label="Posisi foto"></div>
       </div>
@@ -244,12 +270,14 @@
          <p data-template-id="modal-total-label" class="canva-text text-xs" style="color: rgb(118, 105, 102); font-weight: 400; font-style: normal; font-size: 15px;">Total estimasi</p><strong id="modal-total-price" class="mt-1 block text-lg text-[#455b49]"></strong>
         </div>
        </div>
-       <div class="mt-4 flex items-center gap-3"><label data-template-id="modal-quantity-label" for="modal-quantity" class="canva-text text-xs font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Jumlah</label><input id="modal-quantity" type="number" min="1" value="1" inputmode="numeric" class="w-28 rounded-xl border border-[#cbd7c7] bg-white px-3 py-2 text-sm font-bold outline-none">
+       <div class="mt-4 flex items-center gap-3">
+        <label data-template-id="modal-quantity-label" for="modal-quantity" class="canva-text text-xs font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">Jumlah</label><input id="modal-quantity" type="number" min="1" value="1" inputmode="numeric" class="w-28 rounded-xl border border-[#cbd7c7] bg-white px-3 py-2 text-sm font-bold outline-none">
        </div>
       </section>
      </section>
     </div>
-    <footer class="absolute bottom-0 left-0 right-0 border-t border-[#e6ddd4] bg-[#fffdfa]/95 p-4 backdrop-blur"><button id="detail-order-button" type="button" data-template-id="detail-order-button" class="canva-button w-full rounded-2xl py-3.5 text-sm font-bold shadow-[0_10px_22px_rgba(69,91,73,.22)]" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pesan Sekarang</button>
+    <footer class="absolute bottom-0 left-0 right-0 border-t border-[#e6ddd4] bg-[#fffdfa]/95 p-4 backdrop-blur">
+     <button id="detail-order-button" type="button" data-template-id="detail-order-button" class="canva-button w-full rounded-2xl py-3.5 text-sm font-bold shadow-[0_10px_22px_rgba(69,91,73,.22)]" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Pesan Sekarang</button>
     </footer>
    </div>
   </div>
@@ -267,71 +295,89 @@
       <h3 id="order-product-name" class="serif mt-1 text-xl font-semibold"></h3>
       <p id="order-product-summary" class="mt-1 text-sm text-[#766966]"></p>
       <div class="mt-3 grid grid-cols-3 gap-2 text-xs">
-       <div><span class="block text-[#766966]">Total</span><strong id="order-total"></strong>
+       <div>
+        <span class="block text-[#766966]">Total</span><strong id="order-total"></strong>
        </div>
-       <div><span class="block text-[#766966]">DP 50%</span><strong id="order-dp"></strong>
+       <div>
+        <span class="block text-[#766966]">DP 50%</span><strong id="order-dp"></strong>
        </div>
-       <div><span class="block text-[#766966]">Pelunasan</span><strong id="order-balance"></strong>
+       <div>
+        <span class="block text-[#766966]">Pelunasan</span><strong id="order-balance"></strong>
        </div>
       </div>
      </div>
      <div class="mt-5 grid gap-4 sm:grid-cols-2">
-      <div><label data-template-id="customer-name-label" for="customer-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama pemesan</label><input id="customer-name" type="text" class="field">
+      <div>
+       <label data-template-id="customer-name-label" for="customer-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama pemesan</label><input id="customer-name" type="text" class="field">
       </div>
-      <div><label data-template-id="customer-phone-label" for="customer-phone" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nomor WhatsApp</label><input id="customer-phone" type="tel" class="field">
+      <div>
+       <label data-template-id="customer-phone-label" for="customer-phone" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nomor WhatsApp</label><input id="customer-phone" type="tel" class="field">
       </div>
      </div>
      <section id="invitation-fields" class="mt-5 hidden space-y-4">
       <div class="form-group">
        <h3 data-template-id="bride-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Mempelai Wanita</h3>
        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-        <div><label data-template-id="bride-name-label" for="bride-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Mempelai</label><input id="bride-name" type="text" class="field">
+        <div>
+         <label data-template-id="bride-name-label" for="bride-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Mempelai</label><input id="bride-name" type="text" class="field">
         </div>
-        <div><label data-template-id="bride-nickname-label" for="bride-nickname" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Panggilan</label><input id="bride-nickname" type="text" class="field">
+        <div>
+         <label data-template-id="bride-nickname-label" for="bride-nickname" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Panggilan</label><input id="bride-nickname" type="text" class="field">
         </div>
-        <div class="sm:col-span-2"><label data-template-id="bride-parents-label" for="bride-parents" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Orang Tua</label><input id="bride-parents" type="text" class="field">
+        <div class="sm:col-span-2">
+         <label data-template-id="bride-parents-label" for="bride-parents" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Orang Tua</label><input id="bride-parents" type="text" class="field">
         </div>
-        <div class="sm:col-span-2"><label data-template-id="bride-address-label" for="bride-address" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Alamat</label><textarea id="bride-address" rows="2" class="field"></textarea>
+        <div class="sm:col-span-2">
+         <label data-template-id="bride-address-label" for="bride-address" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Alamat</label><textarea id="bride-address" rows="2" class="field"></textarea>
         </div>
        </div>
       </div>
       <div class="form-group">
        <h3 data-template-id="groom-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Mempelai Pria</h3>
        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-        <div><label data-template-id="groom-name-label" for="groom-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Mempelai</label><input id="groom-name" type="text" class="field">
+        <div>
+         <label data-template-id="groom-name-label" for="groom-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Mempelai</label><input id="groom-name" type="text" class="field">
         </div>
-        <div><label data-template-id="groom-nickname-label" for="groom-nickname" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Panggilan</label><input id="groom-nickname" type="text" class="field">
+        <div>
+         <label data-template-id="groom-nickname-label" for="groom-nickname" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Panggilan</label><input id="groom-nickname" type="text" class="field">
         </div>
-        <div class="sm:col-span-2"><label data-template-id="groom-parents-label" for="groom-parents" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Orang Tua</label><input id="groom-parents" type="text" class="field">
+        <div class="sm:col-span-2">
+         <label data-template-id="groom-parents-label" for="groom-parents" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Orang Tua</label><input id="groom-parents" type="text" class="field">
         </div>
-        <div class="sm:col-span-2"><label data-template-id="groom-address-label" for="groom-address" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Alamat</label><textarea id="groom-address" rows="2" class="field"></textarea>
+        <div class="sm:col-span-2">
+         <label data-template-id="groom-address-label" for="groom-address" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Alamat</label><textarea id="groom-address" rows="2" class="field"></textarea>
         </div>
        </div>
       </div>
       <div class="form-group">
        <h3 data-template-id="akad-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Akad Nikah</h3>
        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-        <div><label data-template-id="akad-date-label" for="akad-date" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Hari / Tanggal / Pukul</label><input id="akad-date" type="text" class="field">
+        <div>
+         <label data-template-id="akad-date-label" for="akad-date" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Hari / Tanggal / Pukul</label><input id="akad-date" type="text" class="field">
         </div>
-        <div><label data-template-id="akad-place-label" for="akad-place" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tempat</label><input id="akad-place" type="text" class="field">
+        <div>
+         <label data-template-id="akad-place-label" for="akad-place" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tempat</label><input id="akad-place" type="text" class="field">
         </div>
        </div>
       </div>
       <div class="form-group">
        <h3 data-template-id="reception-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Resepsi</h3>
        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-        <div><label data-template-id="reception-date-label" for="reception-date" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Hari / Tanggal / Pukul</label><input id="reception-date" type="text" class="field">
+        <div>
+         <label data-template-id="reception-date-label" for="reception-date" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Hari / Tanggal / Pukul</label><input id="reception-date" type="text" class="field">
         </div>
-        <div><label data-template-id="reception-place-label" for="reception-place" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tempat</label><input id="reception-place" type="text" class="field">
+        <div>
+         <label data-template-id="reception-place-label" for="reception-place" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tempat</label><input id="reception-place" type="text" class="field">
         </div>
-        <div><label data-template-id="invited-by-label" for="invited-by" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Turut Mengundang</label>
+        <div>
+         <label data-template-id="invited-by-label" for="invited-by" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Turut Mengundang</label>
          <div id="invited-by-list" class="space-y-2">
-          <div class="flex gap-2">
-           <input id="invited-by" type="text" class="field" placeholder="Nama / keluarga"><button type="button" class="remove-invited hidden rounded-xl border border-[#e1d6cc] px-3 text-[#b45957]" aria-label="Hapus baris"><i data-lucide="trash-2" style="width:16px;height:16px"></i></button>
+          <div class="flex gap-2"><input id="invited-by" type="text" class="field" placeholder="Nama / keluarga"><button type="button" class="remove-invited hidden rounded-xl border border-[#e1d6cc] px-3 text-[#b45957]" aria-label="Hapus baris"><i data-lucide="trash-2" style="width:16px;height:16px"></i></button>
           </div>
          </div><button id="add-invited" type="button" data-template-id="add-invited-button" class="canva-button mt-2 rounded-xl border border-[#cbd7c7] bg-[#eaf0e8] px-3 py-2 text-xs font-bold text-[#455b49]" style="background: rgb(234, 240, 232); color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 15px;">+ Tambah Nama / Baris</button>
         </div>
-        <div><label data-template-id="map-link-label" for="map-link" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Link Peta Lokasi</label><input id="map-link" type="url" class="field">
+        <div>
+         <label data-template-id="map-link-label" for="map-link" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Link Peta Lokasi</label><input id="map-link" type="url" class="field">
         </div>
        </div>
       </div>
@@ -340,15 +386,20 @@
       <div class="form-group">
        <h3 data-template-id="yasin-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Data Buku Yasin</h3>
        <div class="mt-4 grid gap-4 sm:grid-cols-2">
-        <div><label data-template-id="deceased-name-label" for="deceased-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Almarhum / Almarhumah</label><input id="deceased-name" type="text" class="field">
+        <div>
+         <label data-template-id="deceased-name-label" for="deceased-name" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Nama Almarhum / Almarhumah</label><input id="deceased-name" type="text" class="field">
         </div>
-        <div><label data-template-id="bin-binti-label" for="bin-binti" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Bin / Binti</label><input id="bin-binti" type="text" class="field">
+        <div>
+         <label data-template-id="bin-binti-label" for="bin-binti" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Bin / Binti</label><input id="bin-binti" type="text" class="field">
         </div>
-        <div><label data-template-id="birth-death-label" for="birth-death" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tanggal Lahir &amp; Wafat</label><input id="birth-death" type="text" class="field">
+        <div>
+         <label data-template-id="birth-death-label" for="birth-death" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Tanggal Lahir &amp; Wafat</label><input id="birth-death" type="text" class="field">
         </div>
-        <div><label data-template-id="pages-label" for="yasin-pages" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Pilihan Jumlah Halaman</label><select id="yasin-pages" class="field"><option>64 hal</option><option>128 hal</option><option>144 hal</option><option>208 hal</option><option>464 hal</option></select>
+        <div>
+         <label data-template-id="pages-label" for="yasin-pages" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Pilihan Jumlah Halaman</label><select id="yasin-pages" class="field"><option>64 hal</option><option>128 hal</option><option>144 hal</option><option>208 hal</option><option>464 hal</option></select>
         </div>
-        <div class="sm:col-span-2"><label data-template-id="remembering-family-label" for="remembering-family" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Keluarga yang Mengenang</label><textarea id="remembering-family" rows="2" class="field"></textarea>
+        <div class="sm:col-span-2">
+         <label data-template-id="remembering-family-label" for="remembering-family" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Keluarga yang Mengenang</label><textarea id="remembering-family" rows="2" class="field"></textarea>
         </div>
        </div>
       </div>
@@ -356,26 +407,49 @@
      <section id="simple-fields" class="mt-5 hidden">
       <div id="banner-design-options" class="form-group mb-4 hidden">
        <h3 data-template-id="design-option-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Pilihan desain</h3>
-       <div class="mt-3 space-y-2 text-sm"><label class="flex items-center gap-2"><input id="design-upload-choice" type="radio" name="design-choice" value="upload" checked=""> <span data-template-id="design-upload-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Sudah Ada Desain (Upload File)</span></label> <label class="flex items-center gap-2"><input id="design-help-choice" type="radio" name="design-choice" value="help"> <span data-template-id="design-help-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Belum Ada Desain (Bantu Buatkan)</span></label>
+       <div class="mt-3 space-y-2 text-sm">
+        <label class="flex items-center gap-2"><input id="design-upload-choice" type="radio" name="design-choice" value="upload" checked=""> <span data-template-id="design-upload-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Sudah Ada Desain (Upload File)</span></label> <label class="flex items-center gap-2"><input id="design-help-choice" type="radio" name="design-choice" value="help"> <span data-template-id="design-help-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Belum Ada Desain (Bantu Buatkan)</span></label>
        </div>
-       <div id="design-upload-wrap" class="mt-3">
-        <label data-template-id="design-file-label" for="design-file" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Unggah file desain</label><input id="design-file" type="file" accept="*" class="field">
+       <div id="design-upload-wrap" class="mt-3"><label data-template-id="design-file-label" for="design-file" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Unggah file desain</label><input id="design-file" type="file" accept="*" class="field">
         <p id="design-file-name" class="mt-2 text-xs text-[#766966]"></p>
        </div>
       </div>
       <div class="form-group">
        <h3 data-template-id="simple-section-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Detail Kebutuhan Cetak</h3>
        <div class="mt-4 space-y-4">
-        <div><label data-template-id="print-title-label" for="print-title" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Judul / Teks pada Cetakan</label><textarea id="print-title" rows="3" class="field"></textarea>
+        <div>
+         <label data-template-id="print-title-label" for="print-title" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Judul / Teks pada Cetakan</label><textarea id="print-title" rows="3" class="field"></textarea>
         </div>
-        <div><label data-template-id="size-material-label" for="size-material" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Ukuran &amp; Bahan</label><input id="size-material" type="text" class="field">
+        <div>
+         <label data-template-id="size-material-label" for="size-material" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Ukuran &amp; Bahan</label><input id="size-material" type="text" class="field">
         </div>
-        <div><label data-template-id="design-notes-label" for="design-notes" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Catatan Khusus Desain</label><textarea id="design-notes" rows="3" class="field"></textarea>
+        <div>
+         <label data-template-id="design-notes-label" for="design-notes" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Catatan Khusus Desain</label><textarea id="design-notes" rows="3" class="field"></textarea>
         </div>
        </div>
       </div>
      </section>
-     <div class="mt-5"><label data-template-id="general-notes-label" for="general-notes" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Catatan tambahan</label><textarea id="general-notes" rows="2" class="field"></textarea>
+     <section class="mt-5 rounded-2xl border border-[#e5ddd3] bg-[#fffdfa] p-4">
+      <h3 data-template-id="payment-title" class="canva-text font-bold" style="color: rgb(69, 91, 73); font-weight: 700; font-style: normal; font-size: 18px;">Metode Pembayaran</h3>
+      <fieldset class="mt-4">
+       <legend data-template-id="payment-status-label" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Jenis pembayaran</legend>
+       <div class="mt-2 flex flex-wrap gap-2">
+        <label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-status" value="DP 50%" checked=""> <span data-template-id="payment-dp-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">DP 50% (Mulai Cetak)</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-status" value="Lunas 100%"> <span data-template-id="payment-full-label" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Lunas 100%</span></label>
+       </div>
+      </fieldset>
+      <fieldset class="mt-4">
+       <legend data-template-id="payment-method-label" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Pilih bank / e-wallet</legend>
+       <div class="mt-2 grid gap-2 sm:grid-cols-2">
+        <label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="BCA" checked=""> <span data-template-id="payment-bca" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Transfer Bank · BCA</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="Mandiri"> <span data-template-id="payment-mandiri" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Transfer Bank · Mandiri</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="BRI"> <span data-template-id="payment-bri" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">Transfer Bank · BRI</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="Dana"> <span data-template-id="payment-dana" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">E-Wallet · Dana</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="Ovo"> <span data-template-id="payment-ovo" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">E-Wallet · Ovo</span></label><label class="flex items-center gap-2 rounded-xl border border-[#e1d6cc] px-3 py-2 text-sm"><input type="radio" name="payment-method" value="QRIS All Payment"> <span data-template-id="payment-qris" class="canva-text" style="color: rgb(51, 42, 39); font-weight: 400; font-style: normal; font-size: 15px;">E-Wallet / QRIS · All Payment</span></label>
+       </div>
+      </fieldset>
+      <div id="payment-detail" class="mt-4 rounded-xl bg-[#eaf0e8] p-4 text-sm">
+       <p id="payment-detail-name" class="font-bold text-[#455b49]"></p>
+       <p id="payment-detail-info" class="mt-1 text-[#766966]"></p><button id="copy-payment" type="button" data-template-id="copy-payment-button" class="canva-button mt-3 rounded-lg bg-[#455b49] px-3 py-2 text-xs font-bold text-white" style="background: rgb(69, 91, 73); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Salin Detail Pembayaran</button>
+      </div>
+     </section>
+     <div class="mt-5">
+      <label data-template-id="general-notes-label" for="general-notes" class="canva-text text-sm font-semibold" style="color: rgb(51, 42, 39); font-weight: 600; font-style: normal; font-size: 15px;">Catatan tambahan</label><textarea id="general-notes" rows="2" class="field"></textarea>
      </div><button type="submit" data-template-id="whatsapp-button" class="canva-button mt-6 w-full rounded-2xl py-3.5 text-sm font-bold shadow-[0_12px_24px_rgba(200,137,131,.25)]" style="background: rgb(200, 137, 131); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 15px;">Kirim Permintaan via WhatsApp</button>
     </form>
    </div>
@@ -392,7 +466,9 @@
       {id:"medali-custom",category:"Medali",name:"Medali Custom Event",series:"Award · Kompetisi · Souvenir",price:24000,minimum:20,description:"Medali custom untuk perlombaan, wisuda, komunitas, dan penghargaan.",imageId:"product-image-6",variants:{"Bahan":["Akrilik","Kuningan","Plastik + Tali Lanyard"]}},
       {id:"kartu-nama",category:"Kartu Nama",name:"Kartu Nama Premium",series:"Branding Profesional",price:700,minimum:100,description:"Kartu nama berkelas untuk memperkuat identitas bisnis dan personal brand.",imageId:"product-image-7",variants:{"Bahan":["Art Carton 260gr","Jasmine Premium"],"Finishing":["Doff","Glossy"]}}
     ];
-    let activeCategory="Semua",activeProduct=null,selectedVariants={},favoriteProducts=new Set(),invitedNames=[""];
+    let activeCategory="Semua",activeProduct=null,selectedVariants={},favoriteProducts=new Set(),invitedNames=[""],paymentStatus="DP 50%",paymentMethod="BCA";
+    const paymentDetails={BCA:{name:"BCA",info:"Nomor rekening belum diatur — isi konfigurasi rekening toko.",copy:""},Mandiri:{name:"Mandiri",info:"Nomor rekening belum diatur — isi konfigurasi rekening toko.",copy:""},BRI:{name:"BRI",info:"Nomor rekening belum diatur — isi konfigurasi rekening toko.",copy:""},Dana:{name:"Dana",info:"Identitas pembayaran belum diatur — isi konfigurasi e-wallet toko.",copy:""},Ovo:{name:"Ovo",info:"Identitas pembayaran belum diatur — isi konfigurasi e-wallet toko.",copy:""},"QRIS All Payment":{name:"QRIS All Payment",info:"Barcode / identitas QRIS belum diatur — isi konfigurasi pembayaran toko.",copy:""}};
+    function updatePaymentDetail(){const d=paymentDetails[paymentMethod];document.getElementById("payment-detail-name").textContent=d.name;document.getElementById("payment-detail-info").textContent=d.info;document.getElementById("copy-payment").textContent=d.copy?"Salin Nomor Rekening":"Salin Detail Pembayaran"}
     const productModal=document.getElementById("product-modal"),orderModal=document.getElementById("order-modal"),modalQuantity=document.getElementById("modal-quantity");
     const formatRupiah=v=>new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(v);
     const valueOf=id=>document.getElementById(id).value.trim()||"-";
@@ -414,8 +490,14 @@
     function renderInvitedNames(){const list=document.getElementById("invited-by-list");list.innerHTML=invitedNames.map((name,i)=>`<div class="flex gap-2"><input type="text" class="field invited-input" value="${name.replace(/"/g,"&quot;")}" placeholder="Nama / keluarga"><button type="button" class="remove-invited ${i===0?"hidden":""} rounded-xl border border-[#e1d6cc] px-3 text-[#b45957]" data-index="${i}" aria-label="Hapus baris"><i data-lucide="trash-2" style="width:16px;height:16px"></i></button></div>`).join("");list.querySelectorAll(".invited-input").forEach((input,i)=>input.addEventListener("input",()=>invitedNames[i]=input.value));list.querySelectorAll(".remove-invited").forEach(button=>button.addEventListener("click",()=>{invitedNames.splice(Number(button.dataset.index),1);renderInvitedNames()}));lucide.createIcons()}document.getElementById("add-invited").addEventListener("click",()=>{invitedNames.push("");renderInvitedNames()});renderInvitedNames();
     document.getElementById("favorite-button").addEventListener("click",()=>{if(!activeProduct)return;favoriteProducts.has(activeProduct.id)?favoriteProducts.delete(activeProduct.id):favoriteProducts.add(activeProduct.id);const active=favoriteProducts.has(activeProduct.id),b=document.getElementById("favorite-button");b.classList.toggle("favorite-active",active);b.setAttribute("aria-pressed",String(active));showToast(active?"Produk disimpan ke favorit":"Produk dihapus dari favorit")});
     [productModal,orderModal].forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m===productModal?closeProductModal():closeOrderModal()}));document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeProductModal();closeOrderModal()}});
-    document.getElementById("order-form").addEventListener("submit",e=>{e.preventDefault();if(!activeProduct)return;const p=priceData(),vars=Object.entries(selectedVariants).map(([k,v])=>`- ${k}: ${v}`).join("\n");let d="";if(activeProduct.category==="Undangan"){d=`\n\nDATA UNDANGAN\nMempelai Wanita\n- Nama: ${valueOf("bride-name")}\n- Nama Panggilan: ${valueOf("bride-nickname")}\n- Orang Tua: ${valueOf("bride-parents")}\n- Alamat: ${valueOf("bride-address")}\n\nMempelai Pria\n- Nama: ${valueOf("groom-name")}\n- Nama Panggilan: ${valueOf("groom-nickname")}\n- Orang Tua: ${valueOf("groom-parents")}\n- Alamat: ${valueOf("groom-address")}\n\nAkad Nikah\n- Hari/Tanggal/Pukul: ${valueOf("akad-date")}\n- Tempat: ${valueOf("akad-place")}\n\nResepsi\n- Hari/Tanggal/Pukul: ${valueOf("reception-date")}\n- Tempat: ${valueOf("reception-place")}\n- Turut Mengundang: ${invitedNames.map(n=>n.trim()||"-").join("\n- ")}\n- Link Peta: ${valueOf("map-link")}`}else if(activeProduct.category==="Buku Yasin"){d=`\n\nDATA BUKU YASIN\n- Nama Almarhum / Almarhumah: ${valueOf("deceased-name")}\n- Bin / Binti: ${valueOf("bin-binti")}\n- Tanggal Lahir & Wafat: ${valueOf("birth-death")}\n- Jumlah Halaman: ${valueOf("yasin-pages")}\n- Keluarga yang Mengenang: ${valueOf("remembering-family")}`}else{d=`\n\nDATA CETAKAN\n- Judul / Teks pada Cetakan: ${valueOf("print-title")}\n- Ukuran & Bahan: ${valueOf("size-material")}\n- Catatan Khusus Desain: ${valueOf("design-notes")}`};const file=document.getElementById("design-file").files[0];if(activeProduct.category==="Banner"&&file)d+=`\n- File Desain: ${file.name}`;const msg=`PERMINTAAN PESANAN BARU\n\nRINCIAN PRODUK\n- Kategori: ${activeProduct.category}\n- Nama Produk: ${activeProduct.name}\n- Seri: ${activeProduct.series}\n${vars}\n- Jumlah: ${p.qty} pcs\n- Harga Satuan: ${formatRupiah(p.unit)}\n- Total Estimasi: ${formatRupiah(p.total)}\n\nPEMBAYARAN\n- DP 50%: ${formatRupiah(p.dp)}\n- Pelunasan: ${formatRupiah(p.balance)}\n\nDATA PEMESAN\n- Nama: ${valueOf("customer-name")}\n- WhatsApp: ${valueOf("customer-phone")}${d}\n\nCATATAN TAMBAHAN\n- ${valueOf("general-notes")}`;window.open(`https://wa.me/6285794579702?text=${encodeURIComponent(msg)}`,"_blank","noopener,noreferrer")});
-    const gallery=document.getElementById("modal-gallery"),dots=document.getElementById("gallery-dots");["Depan","Belakang","Terbuka","Detail Bahan"].forEach((label,i)=>{const dot=document.createElement("button");dot.type="button";dot.className="h-2 w-2 rounded-full bg-[#c88983] opacity-40";dot.setAttribute("aria-label",label);dot.addEventListener("click",()=>gallery.children[i].scrollIntoView({behavior:"smooth",inline:"center"}));dots.appendChild(dot)});gallery.addEventListener("scroll",()=>{const i=Math.round(gallery.scrollLeft/gallery.clientWidth);[...dots.children].forEach((d,n)=>d.classList.toggle("opacity-100",n===i))});document.querySelectorAll('input[name="design-choice"]').forEach(r=>r.addEventListener("change",()=>document.getElementById("design-upload-wrap").classList.toggle("hidden",r.value!=="upload"||!r.checked)));document.getElementById("design-file").addEventListener("change",e=>document.getElementById("design-file-name").textContent=e.target.files[0]?`File dipilih: ${e.target.files[0].name}`:"");updateVisibility();lucide.createIcons();
+    document.getElementById("order-form").addEventListener("submit",e=>{e.preventDefault();if(!activeProduct)return;const p=priceData(),vars=Object.entries(selectedVariants).map(([k,v])=>`- ${k}: ${v}`).join("\n");let d="";if(activeProduct.category==="Undangan"){d=`\n\nDATA UNDANGAN\nMempelai Wanita\n- Nama: ${valueOf("bride-name")}\n- Nama Panggilan: ${valueOf("bride-nickname")}\n- Orang Tua: ${valueOf("bride-parents")}\n- Alamat: ${valueOf("bride-address")}\n\nMempelai Pria\n- Nama: ${valueOf("groom-name")}\n- Nama Panggilan: ${valueOf("groom-nickname")}\n- Orang Tua: ${valueOf("groom-parents")}\n- Alamat: ${valueOf("groom-address")}\n\nAkad Nikah\n- Hari/Tanggal/Pukul: ${valueOf("akad-date")}\n- Tempat: ${valueOf("akad-place")}\n\nResepsi\n- Hari/Tanggal/Pukul: ${valueOf("reception-date")}\n- Tempat: ${valueOf("reception-place")}\n- Turut Mengundang: ${invitedNames.map(n=>n.trim()||"-").join("\n- ")}\n- Link Peta: ${valueOf("map-link")}`}else if(activeProduct.category==="Buku Yasin"){d=`\n\nDATA BUKU YASIN\n- Nama Almarhum / Almarhumah: ${valueOf("deceased-name")}\n- Bin / Binti: ${valueOf("bin-binti")}\n- Tanggal Lahir & Wafat: ${valueOf("birth-death")}\n- Jumlah Halaman: ${valueOf("yasin-pages")}\n- Keluarga yang Mengenang: ${valueOf("remembering-family")}`}else{d=`\n\nDATA CETAKAN\n- Judul / Teks pada Cetakan: ${valueOf("print-title")}\n- Ukuran & Bahan: ${valueOf("size-material")}\n- Catatan Khusus Desain: ${valueOf("design-notes")}`};const file=document.getElementById("design-file").files[0];if(activeProduct.category==="Banner"&&file)d+=`\n- File Desain: ${file.name}`;const paymentAmount=paymentStatus==="DP 50%"?p.dp:p.total;const paymentDetail=paymentDetails[paymentMethod];const msg=`PERMINTAAN PESANAN BARU
+
+PEMBAYARAN DIPILIH
+- Status: ${paymentStatus}
+- Metode: ${paymentMethod}
+- Nominal yang harus dibayarkan: ${formatRupiah(paymentAmount)}
+- Detail: ${paymentDetail.info}\n\nRINCIAN PRODUK\n- Kategori: ${activeProduct.category}\n- Nama Produk: ${activeProduct.name}\n- Seri: ${activeProduct.series}\n${vars}\n- Jumlah: ${p.qty} pcs\n- Harga Satuan: ${formatRupiah(p.unit)}\n- Total Estimasi: ${formatRupiah(p.total)}\n\nPEMBAYARAN\n- DP 50%: ${formatRupiah(p.dp)}\n- Pelunasan: ${formatRupiah(p.balance)}\n\nDATA PEMESAN\n- Nama: ${valueOf("customer-name")}\n- WhatsApp: ${valueOf("customer-phone")}${d}\n\nCATATAN TAMBAHAN\n- ${valueOf("general-notes")}`;window.open(`https://wa.me/6285794579702?text=${encodeURIComponent(msg)}`,"_blank","noopener,noreferrer")});
+    const gallery=document.getElementById("modal-gallery"),dots=document.getElementById("gallery-dots");["Depan","Belakang","Terbuka","Detail Bahan"].forEach((label,i)=>{const dot=document.createElement("button");dot.type="button";dot.className="h-2 w-2 rounded-full bg-[#c88983] opacity-40";dot.setAttribute("aria-label",label);dot.addEventListener("click",()=>gallery.children[i].scrollIntoView({behavior:"smooth",inline:"center"}));dots.appendChild(dot)});gallery.addEventListener("scroll",()=>{const i=Math.round(gallery.scrollLeft/gallery.clientWidth);[...dots.children].forEach((d,n)=>d.classList.toggle("opacity-100",n===i))});document.querySelectorAll('input[name="design-choice"]').forEach(r=>r.addEventListener("change",()=>document.getElementById("design-upload-wrap").classList.toggle("hidden",r.value!=="upload"||!r.checked)));document.getElementById("design-file").addEventListener("change",e=>document.getElementById("design-file-name").textContent=e.target.files[0]?`File dipilih: ${e.target.files[0].name}`:"");document.querySelectorAll('input[name="payment-status"]').forEach(r=>r.addEventListener("change",e=>paymentStatus=e.target.value));document.querySelectorAll('input[name="payment-method"]').forEach(r=>r.addEventListener("change",e=>{paymentMethod=e.target.value;updatePaymentDetail()}));document.getElementById("copy-payment").addEventListener("click",async()=>{const text=paymentDetails[paymentMethod].copy||paymentDetails[paymentMethod].info;try{await navigator.clipboard.writeText(text);const b=document.getElementById("copy-payment");b.textContent="Tersalin!";setTimeout(updatePaymentDetail,1400)}catch(e){showToast("Detail belum dapat disalin")}});updatePaymentDetail();updateVisibility();lucide.createIcons();
   </script>
  
 </body></html>
